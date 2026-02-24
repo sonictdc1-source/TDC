@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакти | TERRADANCE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Зв’язок з TERRADANCE</h1>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="prices.html">Абонементи</a>
+        <a href="trainers.html">Тренери</a>
+        <a href="contact.html">Контакти</a>
+        <a href="rozklad.html">Розклад</a>
+        <a href="vikovi-kategorii.html">Вікові категорії</a>
+    </nav>
+</header>
+
+<section class="contact">
+    <form id="contactForm" class="contact-form"
+          action="https://formspree.io/f/meelzapz" method="POST">
+
+        <label>
+            Ваше ім'я:
+            <input type="text" name="name" placeholder="Ім'я" required>
+        </label>
+
+        <label>
+            Ваш Email:
+            <input type="email" name="_replyto" placeholder="Email" required>
+        </label>
+
+        <label>
+            Повідомлення:
+            <textarea name="message" placeholder="Напишіть ваше повідомлення" required></textarea>
+        </label>
+
+        <button type="submit">Надіслати</button>
+    </form>
+
+    <p id="successMessage" style="display:none; color:#00ff88; margin-top:15px;">
+        Дякуємо! Ваше повідомлення надіслано.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 TERRADANCE</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
